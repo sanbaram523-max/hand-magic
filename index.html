@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Hand Magic - 손모양 마법</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <h1>✋ Hand Magic</h1>
+    <p id="status">검지+중지를 꼬거나, 두 주먹을 위아래로 모아보세요!</p>
+
+    <div id="stageWrap">
+      <div id="stage">
+        <video id="video" autoplay playsinline></video>
+        <canvas id="overlay"></canvas>
+        <div id="whiteout"></div>
+        <div id="spellText"></div>
+      </div>
+    </div>
+
+    <button id="startBtn">카메라 시작</button>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
